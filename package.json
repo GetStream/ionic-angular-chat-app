@@ -29,8 +29,8 @@
     "@ngx-translate/core": "^14.0.0",
     "@stream-io/stream-chat-css": "^1.0.26",
     "rxjs": "~6.6.0",
-    "stream-chat": "^4.4.3",
-    "stream-chat-angular": "^2.6.2",
+    "stream-chat": "^9.44.2",
+    "stream-chat-angular": "^2.13.0",
     "tslib": "^2.2.0",
     "zone.js": "~0.11.4"
   },
